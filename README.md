@@ -13,6 +13,6 @@ Starter code repository for Python and Jupyter Notebook projects
 
 1. ✅ R
 2. ✅ Python
-3. Swift
-4. JavaScript
+3. ✅ Swift
+4. ✅ JavaScript
 5. SQL
